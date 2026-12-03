@@ -365,6 +365,10 @@ finite volume discretisation unless stated otherwise.
 
   - `kirchhoffPlateSolid`: this model solves the Kirchhoff plate equations using
     a segregated finite area method; _requires OpenFOAM.com v2412 or newer_.
+  - `mindlinPlateSolid`: this model solves the Mindlin-Reissner (thick) plate
+    equations for the deflection and the rotation using a finite area method,
+    with a segregated or a block-coupled (PETSc) solution algorithm, and
+    provides free edge conditions; _requires OpenFOAM.com v2412 or newer_.
 
 - **Nonlinear geometry solid models**
 
@@ -374,6 +378,11 @@ finite volume discretisation unless stated otherwise.
   - `nonLinGeomUpdatedLagSolid`: an updated Lagrangian nonlinear geometry solid
     model which solves for the increment of displacement
     $$\Delta \boldsymbol{d}$$ (`DD`) using a segregated approach.
+  - `meshMotionTotalDispSolid`: a quasi-static solid model for moving a mesh
+    owned by another model, e.g. the fluid mesh with the
+    `solids4foamSolidModel` mesh motion solver; solves for the total
+    displacement $$\boldsymbol{d}$$ (`D`) on the current mesh, optionally with
+    finite-strain kinematics; _OpenFOAM.com only_.
   - `coupledPressureDisplacementSolid`: a block-coupled mixed formulation for
     incompressible and nearly incompressible solids, solving the increments of
     displacement $$\Delta \boldsymbol{d}$$ (`DD`) and hydrostatic pressure
