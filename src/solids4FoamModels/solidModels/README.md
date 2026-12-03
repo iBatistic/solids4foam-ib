@@ -365,6 +365,10 @@ finite volume discretisation unless stated otherwise.
 
   - `kirchhoffPlateSolid`: this model solves the Kirchhoff plate equations using
     a segregated finite area method; _requires OpenFOAM.com v2412 or newer_.
+  - `mindlinPlateSolid`: this model solves the Mindlin-Reissner (thick) plate
+    equations for the deflection and the rotation using a finite area method,
+    with a segregated or a block-coupled (PETSc) solution algorithm, and
+    provides free edge conditions; _requires OpenFOAM.com v2412 or newer_.
 
 - **Nonlinear geometry solid models**
 

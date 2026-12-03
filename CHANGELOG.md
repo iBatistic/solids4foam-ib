@@ -8,6 +8,18 @@ release. For complete commit-level details and contributor information, see the
 
 ### Added
 
+- Added the `mindlinPlate` solid model (OpenFOAM.com): a finite area
+  Mindlin-Reissner plate solver for the deflection `w` and the rotation
+  `theta`, after the discretisation of Demirdžić, Muzaferija and Perić, with a
+  segregated and a block-coupled (PETSc, `coupled yes;`) solution algorithm
+  that give the same solution. The `mindlinFreeEdgeDisplacement` and
+  `mindlinFreeEdgeRotation` conditions give free and soft simply supported
+  edges. The new `squarePlateMindlin` tutorial reproduces the clamped thick
+  plate and the thin plate limit, and `cantileverPlateMindlin` verifies the
+  clamped, free and symmetry edges against an exact solution on uniform,
+  skewed and triangular meshes, with an opt-in convergence study. The
+  `cantileverPlateMindlinFreeEdges` tutorial is a thin cantilever plate with
+  three free edges, compared with a Kirchhoff-Love reference solution.
 - Cook's membrane verification studies now store the per-mesh tip
   displacements of the published references migrated from solid-benchmarks
   (Simo and Armero, César de Sá et al., Areias and Abaqus for the
